@@ -1,0 +1,1 @@
+The Motion Counter System is an innovative solution that integrates hardware components to detect and count motion events effectively. Using a motion sensor in conjunction with the CD4017 decade counter, the system processes motion detection signals, displaying the count on a digital display.
